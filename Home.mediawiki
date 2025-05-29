@@ -23,7 +23,17 @@ git clone https://github.com/git-ig/intern_project01
 ```
 cd intern_project01
 ```
-# Rename `.env.example` to `.env` and populate it with your configuration values (DB credentials, ports, etc.)
+# Edit `.env` with following values:
+```
+BACKEND_IP - any ip address from the 172.28.0.0/16 subnet, except
+172.28.0.2
+172.28.0.3
+172.28.0.5
+✅ Recommended IP: 172.28.0.4
+DATABASE - name of your database
+USERNAME - database username
+USERPASSWORD - database user password
+```
 # Copy your databae dump-file into /postgres/ it must be named `2024-08-19.dump`
 # Execute 
 ```
