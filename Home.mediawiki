@@ -41,7 +41,7 @@ USERPASSWORD - database user password
 docker compose up --build -d
 ```
 
-== Acceptance Criteria ==
+=== Acceptance Criteria ===
 '''Given:''' I have followed all setup steps<br/>
 '''When:''' I run <code>docker-compose up --build</code><br/>
 '''Then:''' all services (API, database, frontend) start without errors and are initialized with the provided dump.
