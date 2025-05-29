@@ -34,7 +34,8 @@ DATABASE - name of your database
 USERNAME - database username
 USERPASSWORD - database user password
 ```
-# Copy your databae dump-file into /postgres/ it must be named `2024-08-19.dump`
+# Place your database dump file in the same directory as docker-compose.yml and rename it to: database.dump
+
 # Execute 
 ```
 docker compose up --build -d
